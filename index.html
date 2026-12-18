@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 18px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #345995;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #444;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            color: #345995;
+        }
+
+        .links .active {
+            color: #345995;
+            border-bottom: 2px solid #345995;
+            padding-bottom: 7px;
+        }
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            padding: 60px 20px;
+        }
+
+        .about {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 55px;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            color: #345995;
+            margin-bottom: 15px;
+        }
+
+        .line {
+            width: 70px;
+            height: 4px;
+            background: #65b9b0;
+            margin: 0 auto 25px;
+            border-radius: 10px;
+        }
+
+        .about p {
+            font-size: 17px;
+            color: #666;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .hire {
+            background: #345995;
+            color: white;
+        }
+
+        .contact {
+            background: white;
+            color: #345995;
+            border: 2px solid #345995;
+        }
+
+        .hire:hover {
+            background: #243f70;
+        }
+
+        .contact:hover {
+            background: #345995;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            .about {
+                padding: 35px 20px;
+            }
+
+            .about h2 {
+                font-size: 29px;
+            }
+
+            .about p {
+                font-size: 15px;
+            }
+        }
+        .services, .resume, .contact {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.services h2, .resume h2, .contact h2 {
+    font-size: 35px;
+    color: #345995;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 35px;
+}
+
+/* Services Cards */
+
+.service-container, .resume-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card, .resume-card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #ddd;
+    transition: 0.3s;
+}
+
+.service-card:hover, .resume-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-card h3, .resume-card h3 {
+    color: #345995;
+    margin-bottom: 15px;
+}
+
+.service-card p, .resume-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.resume-card h4 {
+    color: #65b9b0;
+    margin-bottom: 10px;
+}
+
+/* Contact Form */
+
+.contact form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Arial;
+    outline: none;
+}
+
+.contact input:focus, .contact textarea:focus {
+    border-color: #345995;
+}
+
+.contact button {
+    padding: 15px;
+    border: none;
+    background: #345995;
+    color: white;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #243f70;
+}
+
+/* Responsive Design */
+
+@media(max-width: 600px) {
+    .service-card, .resume-card {
+        width: 100%;
+    }
+
+    .services, .resume, .contact {
+        padding: 40px 15px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">SBT</div>
+
+        <div class="links">
+            <a href="#" class="active">Home</a>
+            <a href="#">About</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+    <section class="about">
+
+        <h2>About Me</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Hello! My name is Your Name. I am a passionate and
+            motivated individual with an interest in web design
+            and technology. I have skills in HTML, CSS, Microsoft
+            Excel, and computer applications. I enjoy learning
+            new technologies, creating attractive websites, and
+            solving problems. My goal is to improve my technical
+            skills, gain professional experience, and build a
+            successful career in the IT industry.
+        </p>
+
+        <div class="buttons">
+            <a href="mailto:your@email.com" class="btn hire">
+                Hire Me
+            </a>
+
+            <a href="contact.html" class="btn contact">
+                Contact Me
+            </a>
+        </div>
+
+    </section>
+<section class="services" id="services">
+
+    <h2>My Services</h2>
+    <p class="subtitle">What I Can Do For You</p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Web Design</h3>
+            <p>
+                I create modern, attractive and user-friendly
+                website designs using HTML and CSS.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>MS Office</h3>
+            <p>
+                I can work with Microsoft Word, Excel and
+                PowerPoint to create professional documents.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Frontend Development</h3>
+            <p>
+                I build clean and responsive website layouts
+                using HTML and CSS.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+    <p class="subtitle">Let's Work Together</p>
+
+    <form action="#" method="post">
+
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               required>
+
+        <textarea name="message"
+                  placeholder="Write Your Message"
+                  rows="5"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+</body>
+</html>
